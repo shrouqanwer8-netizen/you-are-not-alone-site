@@ -1,0 +1,1090 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WKD4C8QS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="منصة توعوية من كلية التمريض بجامعة قناة السويس للوقاية من الابتزاز الإلكتروني ومواجهته: أداة تقييم تفاعلية، خطة إجراءات فورية، ودليل طوارئ ودعم في مصر.">
+    <title>منصة الدعم التوعوي والوقاية والمواجهة الفورية ضد الابتزاز الإلكتروني | كلية التمريض - جامعة قناة السويس</title>
+    <!-- تحميل Tailwind CSS للتصميم المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f3f0fb',
+                            100: '#e4dcf6',
+                            200: '#c9bbec',
+                            500: '#7c5cd6',
+                            600: '#6847c0',
+                            700: '#573aa5',
+                            800: '#4a3190',
+                            900: '#3b2778',
+                            950: '#2e1e5f',
+                        },
+                        gold: {
+                            50: '#fff2ee',
+                            100: '#ffe1d8',
+                            200: '#ffc9b9',
+                            300: '#ffb5a0',
+                            400: '#ff9d85',
+                            500: '#f4785a',
+                            600: '#d9573a',
+                            700: '#a8402a',
+                        },
+                        danger: '#c0392b'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- خط القاهرة العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        /* تمييز أصفر خلف الكلمات المهمة في العناوين */
+        .mark-gold {
+            background-image: linear-gradient(transparent 62%, #ffb5a0 62%, #ffb5a0 94%, transparent 94%);
+        }
+        /* شرطة صفراء صغيرة أسفل عناوين الأقسام */
+        .title-dash {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.55rem;
+        }
+        .title-dash::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 3.2rem;
+            height: 0.3rem;
+            border-radius: 9999px;
+            background: #f4785a;
+        }
+        .title-dash.centered::after {
+            right: 50%;
+            transform: translateX(50%);
+        }
+        /* شريط إخباري متحرك */
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: ticker 22s linear infinite;
+        }
+        @keyframes ticker {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            body { scroll-behavior: auto; }
+            .animate-fade-in { animation: none; }
+            .ticker-track { animation: none; }
+        }
+        /* وضوح التنقل بلوحة المفاتيح */
+        a:focus-visible, button:focus-visible, input:focus-visible, label:focus-visible {
+            outline: 3px solid #f4785a;
+            outline-offset: 2px;
+            border-radius: 0.5rem;
+        }
+    </style>
+
+    <style id="motion">
+        .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+        .reveal.in{opacity:1;transform:none}
+        .reveal.from-side{transform:translateX(-28px)}
+        .reveal.from-side.in{transform:none}
+        section [class*="rounded-2xl"],section [class*="rounded-3xl"]{transition:transform .25s ease,box-shadow .25s ease}
+        section [class*="rounded-2xl"]:hover,section [class*="rounded-3xl"]:hover{transform:translateY(-4px);box-shadow:0 14px 30px -12px rgba(60,40,120,.25)}
+        button,a[class*="rounded"]{transition:transform .15s ease,background-color .2s ease,box-shadow .2s ease}
+        button:active,a[class*="rounded"]:active{transform:scale(.96)}
+        #q-progress-bar,#roadmap-progress-bar{transition:width .8s cubic-bezier(.22,1,.36,1)!important}
+        .ticker-track{animation-duration:48s!important}
+        @media (prefers-reduced-motion:reduce){.reveal,.reveal.from-side{opacity:1;transform:none;transition:none}
+        section [class*="rounded-2xl"]:hover,section [class*="rounded-3xl"]:hover{transform:none}
+        #q-progress-bar,#roadmap-progress-bar{transition:none!important}}
+    </style>
+
+    <!-- تتبع الزيارات على Vercel (Plain HTML) -->
+    <script>
+      window.va = window.va || function () {
+        (window.vaq = window.vaq || []).push(arguments);
+      };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+    <!-- تتبع الزيارات عبر Umami -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="d33c2b14-9dd7-43a0-94df-7908bb8b4a14"></script>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-gold-300 selection:text-navy-900">
+
+    <!-- 1. شريط علوي ثابت للأمان -->
+    <div class="sticky top-0 z-50 bg-navy-950 text-white shadow-md px-4 py-2.5 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex justify-between items-center gap-3">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-gold-400 animate-pulse"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. الهيدر الرئيسي -->
+    <header class="bg-white border-b border-slate-200 shadow-sm py-3 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto flex flex-row justify-between items-center gap-4">
+
+            <!-- يمين الهيدر: شعار الكلية صغير -->
+            <div class="flex items-center justify-start shrink-0">
+                <img src="photo2.png" alt="شعار كلية التمريض - جامعة قناة السويس" class="h-12 sm:h-16 w-auto object-contain" onerror="this.style.display='none'">
+            </div>
+
+            <!-- المنتصف: العنوان والرسالة -->
+            <div class="text-center space-y-1 px-2">
+                <h2 class="text-sm sm:text-lg font-black text-navy-800 leading-tight">
+                    منصة الدعم التوعوي والوقاية والمواجهة الفورية ضد الابتزاز الإلكتروني
+                </h2>
+                <p class="text-xs sm:text-sm font-bold text-gold-600">
+                    أنت لست وحدك
+                </p>
+            </div>
+
+            <!-- يسار الهيدر: شعار اليوبيل صغير -->
+            <div class="flex items-center justify-end shrink-0">
+                <img src="photo1.png" alt="شعار اليوبيل الذهبي لجامعة قناة السويس" class="h-12 sm:h-16 w-auto object-contain" onerror="this.style.display='none'">
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+    <!-- 3. القسم التعريفي الرئيسي (Hero Section) -->
+    <section class="relative bg-white py-14 sm:py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="absolute inset-0 opacity-[0.05] bg-[radial-gradient(#4a3190_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-5xl mx-auto relative z-10 text-center space-y-6">
+            <div class="inline-flex items-center gap-2 bg-white text-navy-800 border border-navy-200 shadow-sm px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold">
+                <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                <span>دعم توعوي ونفسي وقانوني وتقني آمن وسري 100%</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-navy-800">
+                الوقاية والمواجهة الفورية <span class="mark-gold">ضد الابتزاز الإلكتروني</span>
+            </h1>
+
+            <p class="text-sm sm:text-lg text-slate-500 max-w-3xl mx-auto leading-relaxed">
+                تهدف هذه المنصة إلى مساعدة المتعرضين للابتزاز الإلكتروني وأسرهم والباحثين والطلاب على فهم مراحل الابتزاز وتحديد مستوى الخطورة فوراً، واتخاذ الإجراءات السليمة لتوثيق الأدلة، ومنع انتشار الصور، وطلب الدعم النفسي والقانوني دون خوف أو وصم.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-3 sm:gap-4 pt-2">
+                <a href="#stage-diagnostic" class="bg-gold-500 hover:bg-gold-600 text-navy-900 font-extrabold py-3.5 px-7 rounded-2xl shadow-lg shadow-gold-500/30 transition flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <span>تحديد مرحلة الابتزاز</span>
+                </a>
+                <a href="#action-roadmap" class="bg-white hover:bg-navy-50 text-navy-800 border-2 border-navy-800 font-bold py-3.5 px-7 rounded-2xl transition flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>خريطة الإجراءات الفورية</span>
+                </a>
+                <a href="#emergency-directory" class="bg-white hover:bg-navy-50 text-navy-800 border-2 border-navy-800 font-bold py-3.5 px-7 rounded-2xl transition flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>دليل الطوارئ في مصر</span>
+                </a>
+            </div>
+
+            <!-- بطاقات الأهمية للضحية والأسرة والباحثين -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6 text-right">
+                <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-11 h-11 rounded-2xl bg-navy-800 text-gold-400 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </span>
+                        <h3 class="font-black text-navy-800 text-base">للضحية</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">خطوات هادئة ومنظمة لإيقاف المبتز وحماية الحسابات وطلب المساعدة الفورية بسرية كاملة.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-11 h-11 rounded-2xl bg-gold-500 text-navy-900 flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-people-roof"></i>
+                        </span>
+                        <h3 class="font-black text-navy-800 text-base">للأسرة</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إرشادات للتعامل الداعم الذي يحفظ سلامة الابن أو الابنة نفسياً ويساندهم قانونياً.</p>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-11 h-11 rounded-2xl bg-navy-500 text-white flex items-center justify-center text-lg shrink-0">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </span>
+                        <h3 class="font-black text-navy-800 text-base">للطلاب والباحثين</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إطار توعوي وقانوني وتمريضي يربط التوعية الرقمية بالصحة النفسية والتشريعات المصرية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. أداة تفاعلية لتحديد مرحلة الابتزاز (من المرحلة 1 إلى المرحلة 4) -->
+    <section id="stage-diagnostic" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="text-center space-y-2.5 mb-8">
+            <span class="inline-block bg-gold-100 text-navy-800 border border-gold-300 text-xs font-extrabold px-3 py-1 rounded-full">أداة تقييم تفاعلية</span>
+            <h2 class="title-dash centered text-2xl sm:text-3xl font-black text-navy-800">تحديد مرحلة الابتزاز ومستوى الخطورة</h2>
+            <p class="text-slate-500 text-xs sm:text-base max-w-2xl mx-auto pt-2">
+                أجيبي عن الأسئلة التالية لتحديد المرحلة (1 إلى 4) والحصول على إرشادات مخصصة لحالتك.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            <div class="bg-navy-800 p-6 text-white flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                    <span class="inline-block bg-gold-500 text-navy-900 text-xs font-extrabold px-3 py-1 rounded-full mb-2">أداة تقييم تفاعلية</span>
+                    <h3 class="text-xl sm:text-2xl font-black flex items-center gap-2">
+                        <i class="fa-solid fa-clipboard-check text-gold-400"></i>
+                        <span>تحديد مرحلة الابتزاز ومستوى الخطورة</span>
+                    </h3>
+                    <p class="text-navy-100 text-xs sm:text-sm mt-1">أجيبي عن الأسئلة التالية لتحديد المرحلة (1 إلى 4) والحصول على إرشادات مخصصة لحالتك.</p>
+                </div>
+                <span class="bg-navy-900/70 border border-gold-500/40 text-gold-200 text-xs px-3 py-1.5 rounded-xl font-semibold">
+                    <i class="fa-solid fa-lock ml-1"></i> فوري وبدون حفظ بيانات
+                </span>
+            </div>
+
+            <!-- نظرة سريعة على المراحل الأربع -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 p-4 sm:px-6 bg-navy-50 border-b border-slate-200 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-navy-200">
+                    <span class="font-black text-navy-700 block">المرحلة 1:</span>
+                    <span class="font-bold text-slate-700">الاستدراج وبناء الثقة</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-gold-200">
+                    <span class="font-black text-gold-700 block">المرحلة 2:</span>
+                    <span class="font-bold text-slate-700">التهديد والمطالب</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-rose-200">
+                    <span class="font-black text-rose-700 block">المرحلة 3:</span>
+                    <span class="font-bold text-slate-700">التنفيذ أو التسريب أو التشهير</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-purple-200">
+                    <span class="font-black text-purple-700 block">المرحلة 4:</span>
+                    <span class="font-bold text-slate-700">الأزمة النفسية الحادة والخطر</span>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6">
+                <!-- شريط التقدم -->
+                <div id="diagnostic-progress-wrap" class="flex justify-between items-center gap-4 border-b border-slate-100 pb-4">
+                    <div class="flex items-center gap-2.5 text-navy-800 font-bold text-xs sm:text-sm">
+                        <span id="q-step-badge" class="w-8 h-8 rounded-full bg-gold-500 text-navy-900 flex items-center justify-center font-black">1</span>
+                        <span id="q-step-label">السؤال 1 من 4</span>
+                    </div>
+                    <div class="w-1/2 sm:w-2/3 bg-slate-200 rounded-full h-2.5 overflow-hidden" role="progressbar" aria-label="تقدم الأسئلة">
+                        <div id="q-progress-bar" class="bg-gold-500 h-2.5 rounded-full transition-all duration-300" style="width: 25%;"></div>
+                    </div>
+                </div>
+
+                <!-- حاوية الأسئلة -->
+                <div id="diagnostic-question-area" class="space-y-4"></div>
+
+                <!-- منطقة عرض النتيجة -->
+                <div id="diagnostic-result-area" class="hidden" aria-live="polite"></div>
+
+                <!-- أزرار التنقل -->
+                <div id="diagnostic-nav-buttons" class="flex justify-between items-center pt-4 border-t border-slate-100">
+                    <button type="button" id="q-prev-btn" onclick="prevDiagnosticStep()" class="hidden px-4 py-2.5 rounded-xl border-2 border-navy-800 text-navy-800 hover:bg-navy-50 font-bold text-xs sm:text-sm transition cursor-pointer">
+                        <i class="fa-solid fa-arrow-right ml-1"></i> السابق
+                    </button>
+                    <button type="button" id="q-next-btn" onclick="nextDiagnosticStep()" class="mr-auto px-6 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs sm:text-sm shadow transition cursor-pointer">
+                        التالي <i class="fa-solid fa-arrow-left mr-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. خريطة طريق متسلسلة للإجراءات الفورية + قائمة تحقق تفاعلية -->
+    <section id="action-roadmap" class="py-14 sm:py-16 bg-navy-50 border-y border-navy-100 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto space-y-10">
+            <div class="text-center space-y-2.5">
+                <span class="inline-block bg-gold-100 text-navy-800 border border-gold-300 text-xs font-extrabold px-3 py-1 rounded-full">خطة عمل متسلسلة</span>
+                <h2 class="title-dash centered text-2xl sm:text-3xl font-black text-navy-800">خريطة الطريق للإجراءات الفورية</h2>
+                <p class="text-slate-500 text-xs sm:text-base max-w-2xl mx-auto pt-2">
+                    اتبعي هذه الخطوات الست بالترتيب وحددي علامة الإنجاز أمام كل خطوة لمتابعة جاهزيتك وحمايتك.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- خطوة 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-rose-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-rose-600 text-white font-black flex items-center justify-center">1</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">عدم الرد أو الدفع</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            لا ترسلي أي أموال أو صور إضافية أو تنازلات. الاستجابة للمطالب تزيد من جرأة المبتز ولا تضمن حذف المحتوى أبداً.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-rose-700">
+                        <i class="fa-solid fa-ban ml-1"></i> تجنبي التفاوض أو الاستجداء المباشر.
+                    </div>
+                </div>
+
+                <!-- خطوة 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-gold-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-gold-500 text-navy-900 font-black flex items-center justify-center">2</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">توثيق الأدلة الرقمية</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            احفظي لقطات شاشة (Screenshots) وتسجيلاً مصوراً للشاشة يوضح المحادثات، التواريخ، أرقام الهواتف، روابط الحسابات، وأي تهديدات أو تحويلات.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-gold-800">
+                        <i class="fa-solid fa-camera ml-1"></i> لا تحذفي الأدلة قبل توثيقها وحفظ نسخة آمنة منها.
+                    </div>
+                </div>
+
+                <!-- خطوة 3 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-navy-500 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-navy-500 text-white font-black flex items-center justify-center">3</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">حظر المبتز وتأمين الحسابات</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            غيّري كلمات المرور فوراً، وفعّلي التحقق بخطوتين (2FA)، وراجعي الجلسات والأجهزة المتصلة، واضبطي خصوصية الحسابات وقوائم الأصدقاء، ثم احظري الحساب بعد التوثيق.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-navy-600">
+                        <i class="fa-solid fa-user-lock ml-1"></i> أمني البريد الإلكتروني المرتبط بالحسابات أولاً.
+                    </div>
+                </div>
+
+                <!-- خطوة 4 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-navy-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-navy-800 text-gold-400 font-black flex items-center justify-center">4</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">الإبلاغ الرسمي</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            تواصلي مع مباحث الإنترنت (108)، أو مكتب شكاوى المرأة (15115)، أو خط نجدة الطفل (16000) لمن هم دون 18 عاماً، مع الاحتفاظ بالسرية الكاملة.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-navy-700">
+                        <i class="fa-solid fa-gavel ml-1"></i> الإبلاغ المبكر يوقف الجاني ويحفظ حقوقك.
+                    </div>
+                </div>
+
+                <!-- خطوة 5 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-emerald-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-emerald-600 text-white font-black flex items-center justify-center">5</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">طلب الدعم النفسي</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            تواصلي مع الخط الساخن للصحة النفسية (16328 أو 08008880700) أو عيادات "واحة" للتعامل مع القلق أو الصدمة أو الشعور بالحصار النفسي.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-emerald-800">
+                        <i class="fa-solid fa-heart-pulse ml-1"></i> الرعاية النفسية خطوة أساسية للتعافي الآمن.
+                    </div>
+                </div>
+
+                <!-- خطوة 6 -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border-t-4 border-purple-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-10 h-10 rounded-2xl bg-purple-600 text-white font-black flex items-center justify-center">6</span>
+                            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg cursor-pointer">
+                                <input type="checkbox" class="roadmap-checkbox accent-navy-800 w-4 h-4 cursor-pointer" onchange="updateRoadmapProgress()">
+                                <span>تم التنفيذ</span>
+                            </label>
+                        </div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800 mb-2">المتابعة القانونية والتقنية</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            استخدمي أدوات منع انتشار الصور (StopNCII.org أو Take It Down) وتابعي إجراءات البلاغ القانوني مع الجهات المختصة أو المستشارين القانونيين.
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-purple-800">
+                        <i class="fa-solid fa-shield-halved ml-1"></i> الجمع بين الحماية التقنية والقانونية يغلق المنافذ.
+                    </div>
+                </div>
+            </div>
+
+            <!-- شريط نسبة الإنجاز لقائمة التحقق -->
+            <div class="bg-white p-5 sm:p-6 rounded-3xl shadow-sm border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-right">
+                    <h4 class="font-extrabold text-navy-800 text-sm sm:text-base">نسبة إنجاز قائمة التحقق الفورية</h4>
+                    <p class="text-xs text-slate-500">يتم تحديث النسبة تلقائياً حسب الخطوات التي قمتِ بتنفيذها.</p>
+                </div>
+                <div class="w-full sm:w-1/2 flex items-center gap-3">
+                    <div class="w-full bg-slate-200 rounded-full h-3.5 overflow-hidden" role="progressbar" aria-label="نسبة إنجاز قائمة التحقق">
+                        <div id="roadmap-progress-bar" class="bg-gold-500 h-3.5 rounded-full transition-all duration-300" style="width: 0%;"></div>
+                    </div>
+                    <span id="roadmap-progress-text" class="font-black text-navy-800 text-sm font-mono min-w-[3.2rem] text-left">0%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. دليل الطوارئ والدعم في مصر -->
+    <section id="emergency-directory" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="text-center space-y-2.5 mb-10">
+            <span class="inline-block bg-gold-100 text-navy-800 border border-gold-300 text-xs font-extrabold px-3 py-1 rounded-full">جهات الدعم والمساندة</span>
+            <h2 class="title-dash centered text-2xl sm:text-3xl font-black text-navy-800">دليل الطوارئ والدعم في جمهورية مصر العربية</h2>
+            <p class="text-slate-500 text-xs sm:text-base max-w-2xl mx-auto pt-2">
+                قنوات رسمية ومعتمدة لتقديم البلاغات والدعم القانوني والنفسي والاجتماعي بسرية تامة.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- مباحث الإنترنت -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-navy-800 text-gold-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-building-shield"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-navy-800">مباحث الإنترنت</h3>
+                            <p class="text-xs text-slate-500">الإدارة العامة لتكنولوجيا المعلومات - وزارة الداخلية</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        تختص بتلقي بلاغات الابتزاز والتهديد والاعتداء على الخصوصية وتتبع الجناة وفحص الأدلة الرقمية.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                    <a href="tel:108" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-gold-400"></i> اتصال: 108
+                    </a>
+                    <button type="button" onclick="copyNumber('108')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-3.5 py-2.5 rounded-xl border cursor-pointer">
+                        <i class="fa-regular fa-copy ml-1"></i> نسخ 108
+                    </button>
+                </div>
+            </div>
+
+            <!-- مكتب شكاوى المرأة بالمجلس القومي للمرأة -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-navy-800">مكتب شكاوى المرأة بالمجلس القومي للمرأة</h3>
+                            <p class="text-xs text-slate-500">استشارات قانونية ونفسية ومساندة للمرأة والأسرة</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        يوفر دعماً قانونياً ونفسياً مجانياً ومتابعة للشكاوى عبر الخط المختصر أو واتساب الشكاوى بسرية.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                    <a href="tel:15115" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-gold-400"></i> اتصال: 15115
+                    </a>
+                    <button type="button" onclick="copyNumber('01007525600')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-3.5 py-2.5 rounded-xl border cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-emerald-600 ml-1"></i> واتساب: 01007525600
+                    </button>
+                </div>
+            </div>
+
+            <!-- خط نجدة الطفل -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-gold-500 text-navy-900 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-navy-800">خط نجدة الطفل (أقل من 18 عاماً)</h3>
+                            <p class="text-xs text-slate-500">المجلس القومي للطفولة والأمومة</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        خدمة حماية واستجابة سريعة ومجانية على مدار الساعة للأطفال والمراهقين المعرضين للخطر أو الابتزاز الإلكتروني.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                    <a href="tel:16000" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-gold-400"></i> اتصال: 16000
+                    </a>
+                    <button type="button" onclick="copyNumber('16000')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-3.5 py-2.5 rounded-xl border cursor-pointer">
+                        <i class="fa-regular fa-copy ml-1"></i> نسخ 16000
+                    </button>
+                </div>
+            </div>
+
+            <!-- الخط الساخن للصحة النفسية -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-extrabold text-base sm:text-lg text-navy-800">الخط الساخن للصحة النفسية</h3>
+                            <p class="text-xs text-slate-500">الأمانة العامة للصحة النفسية - وزارة الصحة والسكان</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        دعم نفسي فوري ومجاني وسري للتعامل مع القلق، الكرب الحاد، الضغوط النفسية، أو حالات الطوارئ النفسية.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                    <a href="tel:16328" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-1.5">
+                        <i class="fa-solid fa-phone text-gold-400"></i> 16328
+                    </a>
+                    <a href="tel:08008880700" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs px-3.5 py-2.5 rounded-xl border">
+                        08008880700
+                    </a>
+                    <button type="button" onclick="copyNumber('16328')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-3 py-2.5 rounded-xl border cursor-pointer">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- عيادات واحة (Oasis) وأقسام الطب النفسي ومراكز استضافة المرأة -->
+        <div class="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-gradient-to-br from-navy-800 to-navy-950 text-white rounded-3xl p-6 shadow-md space-y-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-10 h-10 rounded-2xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-lg border border-gold-500/40 shrink-0">
+                        <i class="fa-solid fa-spa"></i>
+                    </span>
+                    <div>
+                        <h3 class="font-extrabold text-base sm:text-lg">عيادات "واحة" (Oasis) للدعم النفسي وأقسام الطب النفسي</h3>
+                        <p class="text-xs text-gold-300">رعاية نفسية متخصصة للصدمات والضغوط المرتبطة بالعنف والابتزاز</p>
+                    </div>
+                </div>
+                <p class="text-xs sm:text-sm text-navy-100 leading-relaxed">
+                    تقدم جلسات دعم وإرشاد نفسي وعلاجي متخصصة عبر عيادات "واحة" وأقسام الطب النفسي بالمستشفيات الجامعية ومستشفيات الصحة النفسية بالمحافظات.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-10 h-10 rounded-2xl bg-navy-100 text-navy-700 flex items-center justify-center text-lg shrink-0">
+                        <i class="fa-solid fa-house-user"></i>
+                    </span>
+                    <div>
+                        <h3 class="font-extrabold text-base sm:text-lg text-navy-800">مراكز استضافة وحماية المرأة</h3>
+                        <p class="text-xs text-slate-500">إقامة آمنة ورعاية اجتماعية ونفسية وقانونية مؤقتة</p>
+                    </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    توفر بيئة آمنة ودعماً اجتماعياً ونفسياً وقانونياً للحالات التي تحتاج إلى حماية وإيواء مؤقت أو تدخل أسري واجتماعي منظم.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. أدوات تقنية لحماية المحتوى وأبرز نصوص القانون المصري -->
+    <section class="py-14 sm:py-16 bg-navy-50 border-y border-navy-100 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto space-y-12">
+
+            <!-- الأدوات التقنية -->
+            <div class="space-y-6">
+                <div class="text-center space-y-2">
+                    <span class="inline-block bg-gold-100 text-navy-800 border border-gold-300 text-xs font-extrabold px-3 py-1 rounded-full">حماية رقمية</span>
+                    <h2 class="title-dash centered text-2xl sm:text-3xl font-black text-navy-800">أدوات تقنية لحماية المحتوى ومنع انتشاره</h2>
+                    <p class="text-slate-500 text-xs sm:text-sm max-w-2xl mx-auto pt-2">
+                        تعتمد هذه الأدوات على توليد بصمة رقمية مشفرة (Hash) للملف محلياً على جهازك دون رفع الصور الأصلية إلى خوادم المنصة.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <h3 class="font-black text-lg text-navy-800">StopNCII.org</h3>
+                                <span class="bg-navy-100 text-navy-800 text-xs font-bold px-2.5 py-1 rounded-full">للبالغين (+18)</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                تساعد على رصد ومنع مشاركة الصور أو مقاطع الفيديو الخاصة غير التوافقية عبر المنصات الرقمية المشاركة.
+                            </p>
+                        </div>
+                        <a href="https://stopncii.org" target="_blank" rel="noopener noreferrer" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl text-center transition flex items-center justify-center gap-2">
+                            <span>الدخول إلى StopNCII.org</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold-400"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <h3 class="font-black text-lg text-navy-800">Take It Down</h3>
+                                <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-1 rounded-full">للأقل من 18 عاماً</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                أداة مجانية وسرية تساعد القُصّر وأولياء الأمور على منع انتشار الصور أو الفيديوهات الخاصة وإزالتها من المنصات المشاركة.
+                            </p>
+                        </div>
+                        <a href="https://takeitdown.ncmec.org/ar/" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl text-center transition flex items-center justify-center gap-2">
+                            <span>الدخول إلى Take It Down</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- أبرز نصوص القانون المصري -->
+            <div class="space-y-6">
+                <div class="text-center space-y-2">
+                    <span class="inline-block bg-gold-100 text-navy-800 border border-gold-300 text-xs font-extrabold px-3 py-1 rounded-full">الإطار التشريعي</span>
+                    <h2 class="title-dash centered text-2xl sm:text-3xl font-black text-navy-800">أبرز نصوص القانون المصري الداعمة للحماية</h2>
+                    <p class="text-slate-500 text-xs sm:text-sm max-w-2xl mx-auto pt-2">
+                        يجرّم القانون المصري الابتزاز والتهديد وانتهاك الخصوصية والتركيب الرقمي للصور وتسرّب البيانات الشخصية.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-2">
+                        <span class="inline-block bg-navy-100 text-navy-800 text-xs font-bold px-2.5 py-1 rounded-lg">قانون مكافحة جرائم تقنية المعلومات رقم 175 لسنة 2018</span>
+                        <h3 class="font-black text-base text-navy-800">المادتان (25) و (26)</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <strong>المادة 25:</strong> تعاقب بالحبس مدة لا تقل عن 6 أشهر وغرامة مالية على الاعتداء على حرمة الحياة الخاصة أو انتهاك الخصوصية عبر الشبكة المعلوماتية.
+                            <br>
+                            <strong>المادة 26:</strong> تعاقب بالحبس مدة لا تقل عن سنتين وغرامة مالية على استخدام برامج أو تقنيات لمعالجة البيانات وربطها بمحتوى منافٍ للآداب أو يسيء لصاحبه (مثل فبركة الصور).
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-2">
+                        <span class="inline-block bg-rose-100 text-rose-800 text-xs font-bold px-2.5 py-1 rounded-lg">قانون العقوبات المصري</span>
+                        <h3 class="font-black text-base text-navy-800">المادة (327) — التهديد والابتزاز</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            تجرّم التهديد كتابةً أو شفاهةً بارتكاب جريمة أو بإفشاء أمور خادشة للشرف أو الاعتبار، وتُغلظ العقوبة إذا كان التهديد مصحوباً بطلب مال أو منفعة أو تكليف بأمر.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-2 md:col-span-2">
+                        <span class="inline-block bg-navy-100 text-navy-800 text-xs font-bold px-2.5 py-1 rounded-lg">قانون حماية البيانات الشخصية رقم 151 لسنة 2020</span>
+                        <h3 class="font-black text-base text-navy-800">المادة (36) — حماية البيانات الشخصية</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            يحظر قانون حماية البيانات الشخصية جمع البيانات الإلكترونية أو معالجتها أو إفشاءها أو تداولها دون سند قانوني، وتشتد العقوبة إذا كان ذلك لتحقيق منفعة أو بقصد تعريض الشخص للخطر أو الضرر.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <!-- 8. الفوتر الأكاديمي -->
+    <footer class="bg-navy-950 text-navy-100 py-10 px-4 sm:px-6 lg:px-8 border-t border-navy-800">
+        <div class="max-w-6xl mx-auto text-center space-y-4">
+            <div class="space-y-1">
+                <p class="text-sm sm:text-base font-black text-white">
+                    منصة الدعم التوعوي والوقاية والمواجهة الفورية ضد الابتزاز الإلكتروني
+                </p>
+                <p class="text-xs sm:text-sm text-gold-400 font-bold">
+                    كلية التمريض • جامعة قناة السويس (2026 - 2027)
+                </p>
+            </div>
+            <p class="text-xs text-navy-200 max-w-2xl mx-auto leading-relaxed">
+                تنويه: هذه المنصة توعوية وإرشادية ولا تُعد بديلاً عن البلاغ الرسمي لدى الجهات المختصة أو الاستشارة الطبية والنفسية والقانونية المتخصصة. في الحالات الطارئة يُرجى الاتصال الفوري بالجهات الرسمية.
+            </p>
+            <div class="pt-4 border-t border-navy-800/80 text-xs text-navy-200">
+                كلية التمريض — جامعة قناة السويس
+            </div>
+        </div>
+    </footer>
+
+    <!-- إشعار منبثق (Toast) للنسخ والتنبيهات دون استخدام alert() -->
+    <div id="toast-box" class="hidden fixed bottom-5 left-5 z-50 bg-navy-900 text-white border border-navy-700 px-4 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 animate-fade-in">
+        <i class="fa-solid fa-circle-check text-gold-400"></i>
+        <span id="toast-message"></span>
+    </div>
+
+    <script>
+        // عرض رسالة تنبيه مؤقتة أنيقة
+        function showNotification(msg) {
+            const box = document.getElementById("toast-box");
+            const textEl = document.getElementById("toast-message");
+            if (!box || !textEl) return;
+            textEl.textContent = msg;
+            box.classList.remove("hidden");
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                box.classList.add("hidden");
+            }, 2800);
+        }
+
+        // نسخ أرقام الطوارئ إلى الحافظة
+        function copyNumber(num) {
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(num).then(() => {
+                        showNotification("تم نسخ الرقم: " + num);
+                    }).catch(() => fallbackCopy(num));
+                } else {
+                    fallbackCopy(num);
+                }
+            } catch (err) {
+                fallbackCopy(num);
+            }
+        }
+
+        function fallbackCopy(num) {
+            try {
+                const temp = document.createElement("input");
+                temp.value = num;
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                document.body.removeChild(temp);
+                showNotification("تم نسخ الرقم: " + num);
+            } catch (e) {
+                showNotification("الرقم: " + num);
+            }
+        }
+
+        // بيانات أداة تحديد مرحلة الابتزاز (من المرحلة 1 إلى المرحلة 4)
+        const diagnosticQuestions = [
+            {
+                question: "1. ما طبيعة الموقف الحالي مع الطرف الآخر؟",
+                options: [
+                    { label: "محاولة تقرب وبناء ثقة وطلب صور أو معلومات خاصة دون تهديد صريح حتى الآن.", stage: 1, weight: 1 },
+                    { label: "تهديد صريح بنشر صور أو معلومات مقابل المال أو صور إضافية أو تنفيذ طلبات.", stage: 2, weight: 2 },
+                    { label: "بدأ بالفعل في إرسال أو نشر محتوى أو صور معدلة/مفبركة أو التشهير بي.", stage: 3, weight: 3 },
+                    { label: "أشعر بخوف شديد وحصار نفسي وخطر يهدد سلامتي أو استقراري النفسي.", stage: 4, weight: 4 }
+                ]
+            },
+            {
+                question: "2. كيف كان تعاملك مع الطلبات أو الضغوط حتى الآن؟",
+                options: [
+                    { label: "أستجيب أحياناً بدافع المجاملة أو الثقة ولم أتعرض لتهديد مباشر بعد.", stage: 1, weight: 1 },
+                    { label: "دفعت مبلغاً أو أرسلت محتوى إضافياً لكن المطالب والتهديدات مستمرة.", stage: 2, weight: 2 },
+                    { label: "حظرت الحساب أو توقفت عن الرد لكن الطرف الآخر يواصل التشهير أو يتواصل من حسابات أخرى.", stage: 3, weight: 3 },
+                    { label: "أعيش حالة توتر حاد أو انهيار أو عجز عن التصرف بمفردي.", stage: 4, weight: 4 }
+                ]
+            },
+            {
+                question: "3. ما مدى توفر شبكة الدعم أو الإبلاغ حولك الآن؟",
+                options: [
+                    { label: "ألاحظ علامات القلق أو الاستدراج وأرغب في إيقافها مبكراً قبل التصعيد.", stage: 1, weight: 1 },
+                    { label: "أفكر في توثيق الأدلة والتوجه لمباحث الإنترنت أو مكتب شكاوى المرأة.", stage: 2, weight: 2 },
+                    { label: "أحتاج لتدخل قانوني وتقني عاجل لمنع انتشار المحتوى ومحاسبة الجاني.", stage: 3, weight: 3 },
+                    { label: "أشعر بالعزلة أو الخوف من الفضيحة وأحتاج دعماً نفسياً فورياً قبل أي شيء.", stage: 4, weight: 4 }
+                ]
+            },
+            {
+                question: "4. ما أكثر وصف ينطبق على حالتك النفسية واليومية حالياً؟",
+                options: [
+                    { label: "تردد أو قلق بسيط مع قدرة جيدة على اتخاذ القرار وإغلاق الباب.", stage: 1, weight: 1 },
+                    { label: "توتر مستمر واضطراب في النوم أو التركيز بسبب التهديدات.", stage: 2, weight: 2 },
+                    { label: "غضب أو ضغط شديد نتيجة محاولة التشهير أو إرسال المحتوى للآخرين.", stage: 3, weight: 3 },
+                    { label: "إرهاق نفسي شديد أو شعور بالحصار أو أفكار مؤذية للنفس تتطلب مساعدة عاجلة.", stage: 4, weight: 4 }
+                ]
+            }
+        ];
+
+        const stageGuides = {
+            1: {
+                stageName: "المرحلة 1: الاستدراج وبناء الثقة",
+                badge: "مستوى خطورة مبكر — فرصة وقائية عالية",
+                badgeStyle: "bg-navy-100 text-navy-800 border-navy-300",
+                cardStyle: "bg-navy-50/70 border-navy-200",
+                summary: "في هذه المرحلة يحاول المبتز كسب الثقة أو استدراج الضحية لمشاركة صور أو بيانات أو تفاصيل خاصة قد تُستغل لاحقاً.",
+                tips: [
+                    "توقفي فوراً عن إرسال أي صور أو بيانات شخصية أو تفاصيل خاصة.",
+                    "احفظي نسخة من المحادثات الحالية كإجراء احترازي، ثم راجعي إعدادات الخصوصية.",
+                    "لا تشاركي معلومات عن أسرتك أو مواعيدك أو حساباتك الأخرى.",
+                    "استعيني بشخص موثوق أو منصة توعوية إذا شعرتِ بأي عدم ارتياح."
+                ]
+            },
+            2: {
+                stageName: "المرحلة 2: التهديد والمطالب",
+                badge: "تهديد مباشر — يتطلب حزماً وتوثيقاً فورياً",
+                badgeStyle: "bg-gold-100 text-gold-800 border-gold-300",
+                cardStyle: "bg-gold-50/70 border-gold-200",
+                summary: "تظهر هنا مطالب صريحة (مالية أو صوراً إضافية أو منافع) مقرونة بالتهديد بالنشر أو الإضرار بالسمعة.",
+                tips: [
+                    "لا تدفعي أي أموال ولا تستجيبي لأي طلبات إضافية؛ فالدفع يفتح باباً لمطالب متكررة.",
+                    "وثّقي فوراً لقطات الشاشة وتسجيل الشاشة والبيانات التعريفية للحساب أو الرقم.",
+                    "أمّني حساباتك بتغيير كلمات المرور وتفعيل التحقق بخطوتين (2FA).",
+                    "تواصلي مع مباحث الإنترنت (108) أو مكتب شكاوى المرأة (15115) لبدء الإجراءات الرسمية."
+                ]
+            },
+            3: {
+                stageName: "المرحلة 3: التنفيذ أو التسريب أو التشهير",
+                badge: "تصعيد فعلي — تدخل قانوني وتقني عاجل",
+                badgeStyle: "bg-rose-100 text-rose-800 border-rose-300",
+                cardStyle: "bg-rose-50/70 border-rose-200",
+                summary: "يقوم الجاني في هذه المرحلة بإرسال المحتوى أو نشره أو فبركته ومحاولة التشهير بالضحية.",
+                tips: [
+                    "وثّقي الأدلة بدقة دون حذف أي سجل مهم قبل حفظه.",
+                    "استخدمي أدوات الحماية الرقمية مثل StopNCII.org أو Take It Down للحد من انتشار المحتوى.",
+                    "بادري بالإبلاغ الرسمي الفوري لدى مباحث الإنترنت (108) أو الجهات المختصة؛ فالقانون المصري يجرّم ذلك بقوة.",
+                    "تذكري أنكِ المجني عليكِ، وأن التشهير جريمة يعاقب عليها القانون."
+                ]
+            },
+            4: {
+                stageName: "المرحلة 4: الأزمة النفسية الحادة والخطر",
+                badge: "أزمة نفسية عاجلة — اطلبي المساندة الآن",
+                badgeStyle: "bg-purple-100 text-purple-800 border-purple-300",
+                cardStyle: "bg-purple-50/70 border-purple-200",
+                summary: "تمرين بضغط نفسي بالغ أو شعور بالحصار والخطر؛ الأولوية القصوى الآن هي سلامتك النفسية والجسدية.",
+                tips: [
+                    "تواصلي فوراً مع الخط الساخن للصحة النفسية (16328 أو 08008880700) أو عيادات 'واحة' للدعم النفسي.",
+                    "إذا كنتِ أقل من 18 عاماً، اتصلي بخط نجدة الطفل (16000) للحصول على دعم وحماية سرية.",
+                    "لا تبقي وحيدة في لحظات الذروة؛ تحدثي مع مختص أو فرد موثوق في أسرتك.",
+                    "هذا الشعور بالحصار مؤقت ويمكن تجاوزه بالدعم المناسب ولن يحدد مستقبلك."
+                ]
+            }
+        };
+
+        let currentDiagIndex = 0;
+        let selectedDiagOptions = [];
+
+        function renderDiagnosticStep() {
+            const area = document.getElementById("diagnostic-question-area");
+            const badge = document.getElementById("q-step-badge");
+            const label = document.getElementById("q-step-label");
+            const bar = document.getElementById("q-progress-bar");
+            const prevBtn = document.getElementById("q-prev-btn");
+            const nextBtn = document.getElementById("q-next-btn");
+
+            if (!area || !badge || !label || !bar) return;
+
+            const q = diagnosticQuestions[currentDiagIndex];
+            badge.textContent = currentDiagIndex + 1;
+            label.textContent = `السؤال ${currentDiagIndex + 1} من ${diagnosticQuestions.length}`;
+            bar.style.width = `${((currentDiagIndex + 1) / diagnosticQuestions.length) * 100}%`;
+
+            const optionsHtml = q.options.map((opt, idx) => {
+                const isChecked = selectedDiagOptions[currentDiagIndex] === idx;
+                return `
+                    <label class="block p-4 rounded-2xl border-2 transition cursor-pointer ${isChecked ? 'border-navy-800 bg-navy-50 ring-2 ring-gold-400/40' : 'border-slate-200 hover:border-navy-400 hover:bg-slate-50'}">
+                        <div class="flex items-start gap-3">
+                            <input type="radio" name="diagOption" value="${idx}" class="mt-1 w-4 h-4 accent-navy-800 cursor-pointer" ${isChecked ? 'checked' : ''} onchange="chooseDiagnosticOption(${idx})">
+                            <span class="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed">${opt.label}</span>
+                        </div>
+                    </label>
+                `;
+            }).join("");
+
+            area.innerHTML = `
+                <div class="space-y-4 animate-fade-in">
+                    <h3 class="text-base sm:text-lg font-black text-navy-800">${q.question}</h3>
+                    <div class="space-y-2.5">${optionsHtml}</div>
+                </div>
+            `;
+
+            prevBtn.classList.toggle("hidden", currentDiagIndex === 0);
+            nextBtn.innerHTML = currentDiagIndex === diagnosticQuestions.length - 1
+                ? `عرض المرحلة والإرشادات <i class="fa-solid fa-check-circle mr-1"></i>`
+                : `التالي <i class="fa-solid fa-arrow-left mr-1"></i>`;
+        }
+
+        function chooseDiagnosticOption(idx) {
+            selectedDiagOptions[currentDiagIndex] = idx;
+            renderDiagnosticStep();
+        }
+
+        function prevDiagnosticStep() {
+            if (currentDiagIndex > 0) {
+                currentDiagIndex--;
+                renderDiagnosticStep();
+            }
+        }
+
+        function nextDiagnosticStep() {
+            if (selectedDiagOptions[currentDiagIndex] === undefined) {
+                showNotification("يرجى اختيار إجابة واحدة للمتابعة.");
+                return;
+            }
+            if (currentDiagIndex < diagnosticQuestions.length - 1) {
+                currentDiagIndex++;
+                renderDiagnosticStep();
+            } else {
+                showDiagnosticResult();
+            }
+        }
+
+        function showDiagnosticResult() {
+            const scores = { 1: 0, 2: 0, 3: 0, 4: 0 };
+            selectedDiagOptions.forEach((optIdx, qIdx) => {
+                const chosen = diagnosticQuestions[qIdx].options[optIdx];
+                if (chosen) {
+                    scores[chosen.stage] += chosen.weight;
+                }
+            });
+
+            let detectedStage = 1;
+            let highestScore = -1;
+            [1, 2, 3, 4].forEach(st => {
+                if (scores[st] >= highestScore) {
+                    highestScore = scores[st];
+                    detectedStage = st;
+                }
+            });
+
+            const guide = stageGuides[detectedStage];
+            document.getElementById("diagnostic-question-area").classList.add("hidden");
+            document.getElementById("diagnostic-nav-buttons").classList.add("hidden");
+            document.getElementById("diagnostic-progress-wrap").classList.add("hidden");
+
+            const resultArea = document.getElementById("diagnostic-result-area");
+            resultArea.className = `rounded-2xl border p-6 space-y-5 animate-fade-in ${guide.cardStyle}`;
+            resultArea.classList.remove("hidden");
+
+            resultArea.innerHTML = `
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-slate-200/80 pb-4">
+                    <div>
+                        <span class="inline-block text-xs font-extrabold px-3 py-1 rounded-full border mb-2 ${guide.badgeStyle}">${guide.badge}</span>
+                        <h3 class="text-xl sm:text-2xl font-black text-navy-800">${guide.stageName}</h3>
+                    </div>
+                    <button type="button" onclick="resetDiagnosticTool()" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold text-xs px-3.5 py-2 rounded-xl transition cursor-pointer">
+                        <i class="fa-solid fa-rotate-right ml-1"></i> إعادة التقييم
+                    </button>
+                </div>
+
+                <p class="text-xs sm:text-sm text-slate-700 font-bold leading-relaxed">${guide.summary}</p>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-3">
+                    <h4 class="font-extrabold text-navy-800 text-sm sm:text-base flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-gold-500"></i>
+                        <span>الإرشادات الموصى بها لهذه المرحلة:</span>
+                    </h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-700 pr-5 list-disc">
+                        ${guide.tips.map(t => `<li class="font-semibold leading-relaxed">${t}</li>`).join("")}
+                    </ul>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="#action-roadmap" class="bg-navy-800 hover:bg-navy-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition">
+                        الانتقال لخريطة الإجراءات الفورية
+                    </a>
+                    <a href="#emergency-directory" class="bg-gold-500 hover:bg-gold-600 text-navy-900 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl transition">
+                        أرقام الطوارئ والدعم في مصر
+                    </a>
+                </div>
+            `;
+        }
+
+        function resetDiagnosticTool() {
+            currentDiagIndex = 0;
+            selectedDiagOptions = [];
+            document.getElementById("diagnostic-result-area").classList.add("hidden");
+            document.getElementById("diagnostic-question-area").classList.remove("hidden");
+            document.getElementById("diagnostic-nav-buttons").classList.remove("hidden");
+            document.getElementById("diagnostic-progress-wrap").classList.remove("hidden");
+            renderDiagnosticStep();
+        }
+
+        // تحديث نسبة الإنجاز لقائمة التحقق التفاعلية
+        function updateRoadmapProgress() {
+            try {
+                const boxes = document.querySelectorAll(".roadmap-checkbox");
+                if (!boxes.length) return;
+                let checked = 0;
+                boxes.forEach(b => { if (b.checked) checked++; });
+                const pct = Math.round((checked / boxes.length) * 100);
+                const bar = document.getElementById("roadmap-progress-bar");
+                const txt = document.getElementById("roadmap-progress-text");
+                if (bar) bar.style.width = pct + "%";
+                if (txt) txt.textContent = pct + "%";
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            renderDiagnosticStep();
+            updateRoadmapProgress();
+        });
+    </script>
+    <script>
+        (function(){var els=[].slice.call(document.querySelectorAll('section > div, section h2, footer > div'));
+        var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if(rm||!('IntersectionObserver' in window))return;
+        var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+        els.forEach(function(el,i){el.classList.add('reveal');if(false&&i%2)el.classList.add('from-side');io.observe(el)});})();
+    </script>
+
+    <!-- Umami Click Tracking: تتبع نقرات الروابط والأزرار -->
+    <script>
+      window.addEventListener("DOMContentLoaded", function () {
+        // تسجيل الضغط على أي رابط داخل الموقع أو خارجه
+        document.addEventListener("click", function (event) {
+          const link = event.target.closest("a[href]");
+          if (!link) return;
+
+          const details = {
+            url: link.href,
+            text: (link.innerText || link.getAttribute("aria-label") || "").trim().slice(0, 100),
+            type: link.hostname && link.hostname !== window.location.hostname
+              ? "external"
+              : (link.protocol === "tel:" ? "phone" : "internal")
+          };
+
+          if (window.umami && typeof window.umami.track === "function") {
+            window.umami.track("Link Click", details);
+          }
+        }, true);
+
+        // تسجيل الضغط على الأزرار أيضاً، دون تسجيل محتوى النماذج أو البيانات الشخصية
+        document.addEventListener("click", function (event) {
+          const button = event.target.closest("button");
+          if (!button) return;
+
+          const details = {
+            text: (button.innerText || button.getAttribute("aria-label") || "").trim().slice(0, 100),
+            id: button.id || "no-id"
+          };
+
+          if (window.umami && typeof window.umami.track === "function") {
+            window.umami.track("Button Click", details);
+          }
+        }, true);
+      });
+    </script>
+
+</body>
+</html>
+
